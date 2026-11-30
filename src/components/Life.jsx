@@ -5,7 +5,7 @@ import artSketch from "../assets/me/art-sketch.jpg";
 
 const items = [
   { src: artEye, alt: "A colored pencil drawing of an eye", note: "I draw", tilt: -3 },
-  { src: singing, alt: "Andrey singing on stage with a microphone", note: "I sing", tilt: 2 },
+  { src: singing, alt: "Andrey singing on stage with a band", note: "I sing", tilt: 2 },
   { src: artSketch, alt: "Pencil studies of faces", note: "and sketch some more", tilt: -1.5 },
   { src: film, alt: "A still from a film", note: "I watch a lot of films", tilt: 3 },
 ];
