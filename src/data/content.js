@@ -12,6 +12,13 @@ import golem2 from "../assets/projects/golem-2.jpg";
 import golem3 from "../assets/projects/golem-3.jpg";
 import golem4 from "../assets/projects/golem-4.jpg";
 import jebranIcon from "../assets/assets/Jebran_thumbnail.png";
+import jebran1 from "../assets/projects/jebran-1.jpg";
+import jebran2 from "../assets/projects/jebran-2.jpg";
+import jebran3 from "../assets/projects/jebran-3.jpg";
+import jebran4 from "../assets/projects/jebran-4.jpg";
+import jebran5 from "../assets/projects/jebran-5.jpg";
+import jebran6 from "../assets/projects/jebran-6.jpg";
+
 import sentimentIcon from "../assets/assets/sentiment.png";
 import spotiIcon from "../assets/assets/Art/SpotiDupe/Cover.png";
 
@@ -104,9 +111,10 @@ export const projects = [
     did: [
       "Built the platform with a Django backend and a Vite + React frontend.",
       "Implemented the management modules for users, products, inventory, orders, sales and production.",
+      "Built admin tools for tracking ingredient stock and expiry, managing suppliers, and sending resupply orders.",
     ],
-    stack: ["Python", "Django", "React", "Vite", "PayMongo"],
-    shots: [],
+    stack: ["Python", "Django", "React", "Vite", "Tailwind CSS", "PayMongo"],
+    shots: [jebran1, jebran2, jebran3, jebran4, jebran5, jebran6],
     links: [{ label: "View code", href: "https://github.com/BVADBuenviaje/Jebran-Website-Final" }],
   },
   {
