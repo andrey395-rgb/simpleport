@@ -6,6 +6,7 @@ import cssecIcon from "../assets/assets/cssec-website.png";
 import cssec1 from "../assets/projects/cssec-1.jpg";
 import cssec2 from "../assets/projects/cssec-2.jpg";
 import cssec3 from "../assets/projects/cssec-3.jpg";
+import cssec4 from "../assets/projects/cssec-4.jpg";
 import golemIcon from "../assets/assets/delisoft.png";
 import golem1 from "../assets/projects/golem-1.jpg";
 import golem2 from "../assets/projects/golem-2.jpg";
@@ -37,6 +38,7 @@ export const socials = [
 export const projects = [
   {
     id: "msp-convention",
+    featured: true,
     title: "MSP Davao Research Convention 2026",
     kind: "Event website",
     role: "Project manager & frontend developer",
@@ -73,7 +75,7 @@ export const projects = [
       "Deployed the frontend to Netlify and the backend to Hostinger, and fixed production build issues with routing and assets on my own.",
     ],
     stack: ["React", "Netlify", "Hostinger"],
-    shots: [cssec1, cssec2, cssec3],
+    shots: [cssec1, cssec2, cssec3, cssec4],
     links: [{ label: "Visit site", href: "https://addu-cssec-website.netlify.app/" }],
   },
   {
