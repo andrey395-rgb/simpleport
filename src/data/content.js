@@ -20,6 +20,9 @@ import jebran5 from "../assets/projects/jebran-5.jpg";
 import jebran6 from "../assets/projects/jebran-6.jpg";
 
 import sentimentIcon from "../assets/assets/sentiment.png";
+import wsi1 from "../assets/projects/wsi-1.jpg";
+import wsi2 from "../assets/projects/wsi-2.jpg";
+import wsi3 from "../assets/projects/wsi-3.jpg";
 import spotiIcon from "../assets/assets/Art/SpotiDupe/Cover.png";
 
 export const EMAIL = "chubbyramirez103@gmail.com";
@@ -131,9 +134,10 @@ export const projects = [
     did: [
       "Built the GUI in Python with Tkinter, and the math with NumPy.",
       "Designed a modular NLP pipeline that vectorizes feedback and classifies sentiment automatically.",
+      "Added tools to register new sites, add single comments, and batch-upload comment files by browsing or drag and drop, with each analysis saved as a summary report.",
     ],
-    stack: ["Python", "Tkinter", "NumPy", "NLP"],
-    shots: [],
+    stack: ["Python", "Tkinter", "NumPy", "pandas", "NLP"],
+    shots: [wsi1, wsi2, wsi3],
     links: [
       {
         label: "View code",
@@ -148,11 +152,15 @@ export const projects = [
     role: "Developer",
     tile: "#203624",
     icon: spotiIcon,
-    summary: "A music player app built with Flutter.",
+    summary: "A Spotify-style music streaming app for Android, built with Flutter and Firebase.",
     description:
-      "A Spotify-inspired music player for mobile, built to learn Flutter: browsing tracks, playback controls and a now-playing screen.",
-    did: ["Built the app in Flutter and Dart."],
-    stack: ["Flutter", "Dart"],
+      "A music streaming app with accounts, a home feed of new songs and playlists, a song player, and favorites that follow you across devices. Songs and user data live in Firebase, and the app has light and dark modes.",
+    did: [
+      "Built the app in Flutter and Dart with a layered structure: presentation, domain and data, wired together with get_it.",
+      "Added sign up and sign in with Firebase Authentication, and stored songs, users and favorites in Cloud Firestore.",
+      "Built the song player with just_audio, and managed app state with Bloc, including a light/dark theme that is remembered between launches.",
+    ],
+    stack: ["Flutter", "Dart", "Firebase", "Bloc", "just_audio"],
     shots: [],
     links: [{ label: "View code", href: "https://github.com/andrey395-rgb/spotidupe" }],
   },
