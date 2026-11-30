@@ -2,21 +2,39 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/src/assets/assets/icons8-bot-48.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com"/>
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-    <link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"/>
-    
-    
-    <title>Ramirez</title>
-    <!-- <NavBar></NavBar> -->
-     <!-- Calendly badge widget begin -->
-<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
-<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
-<script type="text/javascript">window.onload = function() { Calendly.initBadgeWidget({ url: 'https://calendly.com/chubbyramirez103/30min', text: "Let's Talk!", color: '#7f5af0', textColor: '#ffffff', branding: true }); }</script>
-<!-- Calendly badge widget end -->
+    <title>Andrey Ramirez, fullstack developer</title>
+    <meta
+      name="description"
+      content="Andrey 'Chubs' Ramirez, a computer science student at Ateneo de Davao who builds websites, web apps and Minecraft add-ons."
+    />
+    <link rel="icon" type="image/png" href="/src/assets/assets/icons8-bot-48.png" />
+    <script>
+      // Set the theme before first paint so there's no flash.
+      (function () {
+        var t = null;
+        try { t = localStorage.getItem("theme"); } catch (e) {}
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.setAttribute("data-theme", t);
+      })();
+    </script>
+    <!-- Calendly badge widget -->
+    <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet" />
+    <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+    <script type="text/javascript">
+      window.addEventListener("load", function () {
+        if (!window.Calendly) return;
+        Calendly.initBadgeWidget({
+          url: "https://calendly.com/chubbyramirez103/30min",
+          text: "Book a 30-min call",
+          color: "#a9482a",
+          textColor: "#fdf6ec",
+          branding: false,
+        });
+      });
+    </script>
   </head>
   <body>
     <div id="root"></div>

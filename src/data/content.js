@@ -1,0 +1,192 @@
+import mspLogo from "../assets/projects/msp-logo.jpg";
+import msp1 from "../assets/projects/msp-1.jpg";
+import msp2 from "../assets/projects/msp-2.jpg";
+import msp3 from "../assets/projects/msp-3.jpg";
+import cssecIcon from "../assets/assets/cssec-website.png";
+import cssec1 from "../assets/projects/cssec-1.jpg";
+import cssec2 from "../assets/projects/cssec-2.jpg";
+import cssec3 from "../assets/projects/cssec-3.jpg";
+import golemIcon from "../assets/assets/delisoft.png";
+import golem1 from "../assets/projects/golem-1.jpg";
+import golem2 from "../assets/projects/golem-2.jpg";
+import golem3 from "../assets/projects/golem-3.jpg";
+import golem4 from "../assets/projects/golem-4.jpg";
+import jebranIcon from "../assets/assets/Jebran_thumbnail.png";
+import sentimentIcon from "../assets/assets/sentiment.png";
+import spotiIcon from "../assets/assets/Art/SpotiDupe/Cover.png";
+
+export const EMAIL = "chubbyramirez103@gmail.com";
+
+export const socials = [
+  { label: "GitHub", href: "https://github.com/andrey395-rgb" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/andrey-ramirez-b024a9303/" },
+  { label: "Facebook", href: "https://www.facebook.com/nathanandrey.ramirez" },
+];
+
+// tile: background behind the project icon. cover: icon fills the tile.
+export const projects = [
+  {
+    id: "msp-convention",
+    title: "MSP Davao Research Convention 2026",
+    kind: "Event website",
+    role: "Project manager & frontend developer",
+    tile: "#275b1d",
+    icon: mspLogo,
+    cover: true,
+    summary:
+      "The official site for the Mathematical Society of the Philippines Davao Region Chapter's 2026 research convention.",
+    description:
+      "A home base for the two-day convention: what it's about, the full program with speakers, announcements, partners, and registration. Built for mathematicians, educators, researchers and students coming in from across the Philippines.",
+    did: [
+      "Led the team as project manager: set milestones, ran the timeline and kept design and development in sync with the organizers.",
+      "Built frontend pages and components for the site.",
+      "Shipped it ahead of the October 2026 convention.",
+    ],
+    stack: ["Vite", "Vercel"],
+    shots: [msp1, msp2, msp3],
+    links: [{ label: "Visit site", href: "https://msp-convention-website.vercel.app/" }],
+  },
+  {
+    id: "cssec",
+    title: "CSSEC Website",
+    kind: "Student org website",
+    role: "Frontend developer",
+    tile: "#3a1663",
+    icon: cssecIcon,
+    summary:
+      "The official website of Ateneo de Davao's Computer Studies Student Executive Council.",
+    description:
+      "An information hub for computer studies students: upcoming events with date filters, the council's activities, officers, and where to find CSSEC online.",
+    did: [
+      "Built the site on a responsive, reusable component structure.",
+      "Made the events, projects and officers pages data-driven, and kept heavy assets loading efficiently in production.",
+      "Deployed the frontend to Netlify and the backend to Hostinger, and fixed production build issues with routing and assets on my own.",
+    ],
+    stack: ["React", "Netlify", "Hostinger"],
+    shots: [cssec1, cssec2, cssec3],
+    links: [{ label: "Visit site", href: "https://addu-cssec-website.netlify.app/" }],
+  },
+  {
+    id: "golem-elemental",
+    title: "Golem Elemental",
+    kind: "Minecraft add-on, commercial release",
+    role: "Game developer at Delisoft Studios",
+    tile: "#1f2a2b",
+    icon: golemIcon,
+    summary:
+      "A Minecraft Bedrock add-on of companion golems, sold on the Minecraft Marketplace.",
+    description:
+      "Golem Elemental adds a set of custom pet golems, each with its own look, personality and abilities, built to fit right into the Overworld. It launched on the Minecraft Marketplace in March 2026.",
+    did: [
+      "Engineered the core gameplay logic and technical framework of the add-on.",
+      "Programmed custom entity behaviors, animations and interaction events with Bedrock behavior packs and JSON.",
+      "Wrote the AI routines and mechanics for the pets, including the Eclipsid, and balanced them for normal play.",
+    ],
+    stack: ["Minecraft Bedrock", "Behavior packs", "JSON"],
+    shots: [golem1, golem2, golem3, golem4],
+    links: [
+      {
+        label: "See it on the Marketplace",
+        href: "https://www.bedrockexplorer.com/@delisoft-studios/golem-elemental",
+      },
+    ],
+  },
+  {
+    id: "jebran",
+    title: "Jebran Miki Website",
+    kind: "E-commerce platform",
+    role: "Fullstack developer",
+    tile: "#f1c86a",
+    icon: jebranIcon,
+    summary: "A full-stack store and back-office for the Jebran Miki Company.",
+    description:
+      "An online store paired with the tools the business runs on: users, products, inventory, orders, sales and production, all in one system, with online payments through PayMongo.",
+    did: [
+      "Built the platform with a Django backend and a Vite + React frontend.",
+      "Implemented the management modules for users, products, inventory, orders, sales and production.",
+    ],
+    stack: ["Python", "Django", "React", "Vite", "PayMongo"],
+    shots: [],
+    links: [{ label: "View code", href: "https://github.com/BVADBuenviaje/Jebran-Website-Final" }],
+  },
+  {
+    id: "sentiment-wsi",
+    title: "Website Satisfaction Index",
+    kind: "Machine learning project",
+    role: "Developer",
+    tile: "#2b2d2f",
+    icon: sentimentIcon,
+    summary:
+      "Scores how satisfied users are with a website by reading what they write about it.",
+    description:
+      "A desktop app that turns written user feedback into a Website Satisfaction Index (WSI). Comments become word vectors, get compared by cosine similarity, and are sorted into positive, neutral and negative, so two sites can be compared side by side.",
+    did: [
+      "Built the GUI in Python with Tkinter, and the math with NumPy.",
+      "Designed a modular NLP pipeline that vectorizes feedback and classifies sentiment automatically.",
+    ],
+    stack: ["Python", "Tkinter", "NumPy", "NLP"],
+    shots: [],
+    links: [
+      {
+        label: "View code",
+        href: "https://github.com/andrey395-rgb/Sentiment-based-Website-Satisfaction-Index-Using-Word-Vectors",
+      },
+    ],
+  },
+  {
+    id: "spotidupe",
+    title: "SpotiDupe",
+    kind: "Mobile app",
+    role: "Developer",
+    tile: "#203624",
+    icon: spotiIcon,
+    summary: "A music player app built with Flutter.",
+    description:
+      "A Spotify-inspired music player for mobile, built to learn Flutter: browsing tracks, playback controls and a now-playing screen.",
+    did: ["Built the app in Flutter and Dart."],
+    stack: ["Flutter", "Dart"],
+    shots: [],
+    links: [{ label: "View code", href: "https://github.com/andrey395-rgb/spotidupe" }],
+  },
+];
+
+export const experience = [
+  {
+    org: "SAMAHAN Systems Development",
+    role: "Frontend developer",
+    points: [
+      "Build university-wide web apps for Ateneo de Davao with UI/UX designers and backend engineers.",
+      "Set milestones and manage timelines so tools ship ahead of major cluster events.",
+      "Write system architecture docs and user manuals so projects are easy to hand over.",
+    ],
+  },
+  {
+    org: "CSSEC Source Code Committee",
+    role: "Project head",
+    points: [
+      "Ran the development team's milestones and timelines for cluster events.",
+      "Kept architecture docs and user manuals up to date for long-term upkeep.",
+    ],
+  },
+  {
+    org: "SAMAHAN Department of Academic Affairs",
+    role: "CS cluster academic affairs assistant head",
+    points: ["Help lead initiatives that address academic concerns of the CS cluster."],
+  },
+  {
+    org: "Delisoft Studios",
+    role: "Roblox & Minecraft game developer",
+    points: [
+      "Built inventory and shop UIs with working game logic behind them.",
+      "Made a full obstacle course game with progress tracking, checkpoint saving and teleports.",
+      "Modeled and programmed companion entities, and the behaviors for a vehicle pack: two cars, a motorcycle, a boat and a helicopter.",
+    ],
+  },
+];
+
+export const skills = [
+  { group: "Frontend", items: ["HTML", "CSS", "JavaScript", "React", "Vite"] },
+  { group: "Backend & data", items: ["Python", "Django", "PHP", "MySQL", "PostgreSQL", "Firebase"] },
+  { group: "Other languages", items: ["Java", "C", "C++", "Dart / Flutter"] },
+  { group: "Games", items: ["Roblox Luau", "Minecraft Bedrock add-ons"] },
+];

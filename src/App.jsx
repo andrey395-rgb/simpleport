@@ -1,32 +1,35 @@
-import "./App.css";
-import Hero from "./sections/Hero/Hero";
-import Projects from "./sections/Projects/Projects";
-import Skills from "./sections/Skills/Skills";
-import Contactsfinal from "./sections/Contact/Contacts";
-import Footer from "./sections/Footer/Footer";
-import NavBar from "./sections/NavBar/NavBar";
-import Organization from "./sections/Organization/Organization";
-import Personal from "./sections/Personal/Personal";
-import Art from "./sections/Art/Art";
+import { useState } from "react";
+import Nav from "./components/Nav";
+import Hero from "./components/Hero";
+import About from "./components/About";
+import Projects from "./components/Projects";
+import ProjectModal from "./components/ProjectModal";
+import Experience from "./components/Experience";
+import Skills from "./components/Skills";
+import Life from "./components/Life";
+import Contact from "./components/Contact";
+import Footer from "./components/Footer";
 
 function App() {
+  const [openProject, setOpenProject] = useState(null);
+
   return (
     <>
-    
-      <NavBar/>
-      <Hero />
-      {/* add typing effect/ banner/ elemtns */}
-      <Projects />
-      <Organization />
-      {/* add images actual projects / add hover effect image stuff*/}
-      <Skills />
-      {/* add actual images */}
-      <Personal/>
-
-      <Contactsfinal />
-      {/* properly link */}
-      {/* <Art/> */}
+      <a className="skip" href="#main">Skip to content</a>
+      <Nav />
+      <main id="main">
+        <Hero />
+        <About />
+        <Projects onOpen={setOpenProject} />
+        <Experience />
+        <Skills />
+        <Life />
+        <Contact />
+      </main>
       <Footer />
+      {openProject && (
+        <ProjectModal project={openProject} onClose={() => setOpenProject(null)} />
+      )}
     </>
   );
 }
