@@ -8,7 +8,7 @@ function Projects({ onOpen }) {
         <p className="section__sub">Click a project for the story, screenshots and links.</p>
       </div>
       <ul className="projects">
-        {projects.map((p) => (
+        {projects.filter((p) => !p.hidden).map((p) => (
           <li key={p.id}>
             <button
               type="button"

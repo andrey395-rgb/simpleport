@@ -147,6 +147,7 @@ export const projects = [
   },
   {
     id: "spotidupe",
+    hidden: true, // hidden until screenshots are ready
     title: "SpotiDupe",
     kind: "Mobile app",
     role: "Developer",
