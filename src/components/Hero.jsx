@@ -40,16 +40,6 @@ function Hero() {
           <img src={portrait} alt="Portrait of Andrey Ramirez" width="800" height="1000" />
           <figcaption className="hand">friends call me Chubs</figcaption>
         </div>
-        <p className="hand hero__note hero__note--top" aria-hidden="true">
-          based in Davao City
-          <svg viewBox="0 0 60 40" width="54" height="36">
-            <path d="M4 6 C 22 4, 40 12, 50 30" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-            <path d="M42 28 L 51 32 L 52 22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-          </svg>
-        </p>
-        <p className="hand hero__note hero__note--side" aria-hidden="true">
-          open to internships!
-        </p>
       </figure>
     </section>
   );

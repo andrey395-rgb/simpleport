@@ -351,38 +351,6 @@ main {
   animation: drop-in 0.9s cubic-bezier(0.2, 0.9, 0.25, 1.1) both;
 }
 
-.hero__note {
-  position: absolute;
-  color: var(--clay);
-  font-size: 1.55rem;
-}
-
-.hero__note--top {
-  top: -8px;
-  left: -36px;
-  display: flex;
-  align-items: flex-start;
-  gap: 2px;
-  transform: rotate(-6deg);
-  animation: fade 0.5s 0.7s both;
-}
-
-.hero__note--top svg {
-  margin-top: 10px;
-}
-
-.hero__note--side {
-  right: -26px;
-  bottom: 70px;
-  background: var(--moss);
-  color: var(--paper);
-  padding: 4px 12px 6px;
-  border-radius: 6px;
-  transform: rotate(8deg);
-  font-size: 1.35rem;
-  animation: fade 0.5s 0.9s both;
-}
-
 @keyframes drop-in {
   from {
     opacity: 0;
@@ -407,12 +375,6 @@ main {
   .hero__photo {
     order: -1;
     width: min(76%, 320px);
-  }
-  .hero__note--top {
-    left: -20px;
-  }
-  .hero__note--side {
-    right: -18px;
   }
 }
 
