@@ -37,7 +37,7 @@ function Hero() {
 
       <figure className="hero__photo">
         <div className="polaroid">
-          <img src={portrait} alt="Portrait of Andrey Ramirez" width="720" height="720" />
+          <img src={portrait} alt="Portrait of Andrey Ramirez" width="800" height="1000" />
           <figcaption className="hand">friends call me Chubs</figcaption>
         </div>
         <p className="hand hero__note hero__note--top" aria-hidden="true">
