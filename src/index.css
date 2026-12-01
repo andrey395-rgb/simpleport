@@ -302,10 +302,13 @@ main {
 .hero__socials {
   display: flex;
   gap: 22px;
+  margin-top: -10px;
   font-size: 1rem;
 }
 
 .hero__socials a {
+  display: inline-block;
+  padding-block: 10px;
   color: var(--muted);
   text-decoration-color: var(--line);
   text-underline-offset: 4px;
@@ -715,6 +718,11 @@ main {
 
 .project--featured .project__summary {
   font-size: 1.08rem;
+  color: color-mix(in srgb, var(--muted) 80%, var(--ink));
+}
+
+.project--featured .project__kind {
+  color: color-mix(in srgb, var(--clay) 82%, var(--ink));
 }
 
 .project__more {
@@ -1086,7 +1094,7 @@ main {
   text-decoration: underline;
   text-decoration-thickness: 3px;
   text-underline-offset: 8px;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
   margin-bottom: 28px;
 }
 
@@ -1114,9 +1122,8 @@ main {
   font-size: 0.95rem;
 }
 
-.footer .hand {
-  font-size: 1.4rem;
-  color: var(--clay);
+.footer__role {
+  letter-spacing: 0.01em;
 }
 
 /* ---------- Scroll reveals (AOS) ---------- */

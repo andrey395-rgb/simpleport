@@ -14,7 +14,7 @@ function Nav() {
   return (
     <header className="nav">
       <div className="nav__inner">
-        <a href="#top" className="nav__logo" aria-label="Andrey Ramirez, back to top">
+        <a href="#top" className="nav__logo" aria-label="chub. Andrey Ramirez, back to top">
           chub<span>.</span>
         </a>
         <nav aria-label="Main">

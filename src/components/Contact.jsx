@@ -23,7 +23,8 @@ function Contact() {
         Have an internship, a project, or just want to say hi? My inbox is open.
       </p>
       <a className="contact__email" href={mailto} data-aos="fade-up" data-aos-delay="100">
-        {EMAIL}
+        {EMAIL.split("@")[0]}
+        <wbr />@{EMAIL.split("@")[1]}
       </a>
       <div className="contact__actions">
         <a className="btn btn--solid" href={mailto}>
