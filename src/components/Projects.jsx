@@ -1,9 +1,25 @@
+import { useRef, useState } from "react";
 import { projects } from "../data/content";
+
+const PER_PAGE = 3;
 
 function Projects({ onOpen }) {
   const visible = projects.filter((p) => !p.hidden);
   const featured = visible.find((p) => p.featured);
   const rest = visible.filter((p) => p !== featured);
+
+  const pageCount = Math.max(1, Math.ceil(rest.length / PER_PAGE));
+  const [page, setPage] = useState(0);
+  const gridRef = useRef(null);
+  const shown = rest.slice(page * PER_PAGE, page * PER_PAGE + PER_PAGE);
+
+  const goTo = (next) => {
+    if (next < 0 || next >= pageCount || next === page) return;
+    setPage(next);
+    // Keep the grid in view if the page change moved it above the fold.
+    const top = gridRef.current?.getBoundingClientRect().top ?? 0;
+    if (top < 80) gridRef.current.scrollIntoView({ block: "start" });
+  };
 
   return (
     <section id="work" className="section">
@@ -33,31 +49,69 @@ function Projects({ onOpen }) {
         </button>
       )}
 
-      <ul className="projects">
-        {rest.map((p, i) => (
-          <li key={p.id} data-aos="fade-up" data-aos-delay={i * 80}>
+      <div ref={gridRef} className="projects-wrap" data-aos="fade-up">
+        <ul className="projects" key={page} aria-live="polite">
+          {shown.map((p) => (
+            <li key={p.id}>
+              <button
+                type="button"
+                className="project"
+                onClick={() => onOpen(p)}
+                aria-haspopup="dialog"
+              >
+                <span
+                  className={`project__tile${p.cover ? " project__tile--cover" : ""}`}
+                  style={{ backgroundColor: p.tile }}
+                >
+                  <img src={p.icon} alt="" />
+                </span>
+                <span className="project__meta">
+                  <span className="project__kind">{p.kind}</span>
+                  <span className="project__title">{p.title}</span>
+                  <span className="project__summary">{p.summary}</span>
+                  <span className="project__role">{p.role}</span>
+                </span>
+              </button>
+            </li>
+          ))}
+        </ul>
+
+        {pageCount > 1 && (
+          <nav className="pager" aria-label="Project pages">
             <button
               type="button"
-              className="project"
-              onClick={() => onOpen(p)}
-              aria-haspopup="dialog"
+              className="pager__step"
+              onClick={() => goTo(page - 1)}
+              disabled={page === 0}
             >
-              <span
-                className={`project__tile${p.cover ? " project__tile--cover" : ""}`}
-                style={{ backgroundColor: p.tile }}
-              >
-                <img src={p.icon} alt="" loading="lazy" />
-              </span>
-              <span className="project__meta">
-                <span className="project__kind">{p.kind}</span>
-                <span className="project__title">{p.title}</span>
-                <span className="project__summary">{p.summary}</span>
-                <span className="project__role">{p.role}</span>
-              </span>
+              Previous
             </button>
-          </li>
-        ))}
-      </ul>
+            <ol className="pager__pages">
+              {Array.from({ length: pageCount }, (_, i) => (
+                <li key={i}>
+                  <button
+                    type="button"
+                    className="pager__num"
+                    aria-current={i === page ? "page" : undefined}
+                    aria-label={`Page ${i + 1} of ${pageCount}`}
+                    onClick={() => goTo(i)}
+                  >
+                    {i + 1}
+                  </button>
+                </li>
+              ))}
+            </ol>
+            <button
+              type="button"
+              className="pager__step"
+              onClick={() => goTo(page + 1)}
+              disabled={page === pageCount - 1}
+            >
+              Next
+            </button>
+          </nav>
+        )}
+      </div>
     </section>
   );
 }

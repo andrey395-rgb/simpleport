@@ -553,6 +553,65 @@ main {
   font-weight: 600;
 }
 
+/* Project pages */
+.projects {
+  animation: page-in 0.35s ease;
+}
+
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+.pager {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 44px;
+}
+
+.pager__pages {
+  display: flex;
+  gap: 6px;
+}
+
+.pager__step,
+.pager__num {
+  min-width: 44px;
+  height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 2px solid var(--line);
+  background: transparent;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.pager__num {
+  padding: 0;
+}
+
+.pager__step:hover:not(:disabled),
+.pager__num:hover {
+  border-color: var(--ink);
+}
+
+.pager__num[aria-current="page"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+
+.pager__step:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
 /* Featured project */
 .project--featured {
   display: grid;
