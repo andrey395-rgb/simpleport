@@ -50,6 +50,7 @@ html {
 
 body {
   margin: 0;
+  overflow-x: clip;
   background: var(--paper);
   color: var(--ink);
   font-family: var(--font);
@@ -410,6 +411,57 @@ main {
 }
 
 /* ---------- About ---------- */
+.marquee {
+  /* Break out of the centered column so the band runs edge to edge. */
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-bottom: clamp(36px, 5vw, 56px);
+  padding-block: 10px;
+  overflow: hidden;
+  border-block: 1px solid var(--line);
+}
+
+.marquee__track {
+  display: flex;
+  width: max-content;
+  animation: marquee 42s linear infinite;
+}
+
+.marquee__group {
+  display: flex;
+  flex-shrink: 0;
+}
+
+.marquee__item {
+  display: inline-flex;
+  align-items: center;
+  gap: clamp(18px, 2.4vw, 32px);
+  padding-right: clamp(18px, 2.4vw, 32px);
+  font-size: clamp(3rem, 8vw, 6.5rem);
+  font-weight: 800;
+  font-variation-settings: "wdth" 75;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+}
+
+.marquee__item:nth-child(even) {
+  color: var(--clay);
+}
+
+.marquee__mark {
+  width: 0.36em;
+  height: 0.36em;
+  color: var(--muted);
+  flex-shrink: 0;
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
 .about__grid {
   display: grid;
   grid-template-columns: 1.4fr 1fr;
@@ -1077,6 +1129,9 @@ main {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  .marquee__track {
+    animation: none !important;
   }
   /* AOS skips animating here but leaves elements hidden; show them. */
   [data-aos] {
