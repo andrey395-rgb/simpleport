@@ -51,6 +51,7 @@ html {
 body {
   margin: 0;
   overflow-x: clip;
+  container-type: inline-size;
   background: var(--paper);
   color: var(--ink);
   font-family: var(--font);
@@ -415,6 +416,9 @@ main {
   /* Break out of the centered column so the band runs edge to edge. */
   width: 100vw;
   margin-left: calc(50% - 50vw);
+  /* Measure against the body (container below), which excludes the scrollbar. */
+  width: 100cqw;
+  margin-left: calc(50% - 50cqw);
   margin-bottom: clamp(36px, 5vw, 56px);
   padding-block: 10px;
   overflow: hidden;
