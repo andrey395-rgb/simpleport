@@ -24,6 +24,15 @@ import sentimentIcon from "../assets/assets/sentiment.png";
 import wsi1 from "../assets/projects/wsi-1.jpg";
 import wsi2 from "../assets/projects/wsi-2.jpg";
 import wsi3 from "../assets/projects/wsi-3.jpg";
+import bulletinIcon from "../assets/projects/bulletin-icon.png";
+import bulletin1 from "../assets/projects/bulletin-1.jpg";
+import bulletin2 from "../assets/projects/bulletin-2.jpg";
+import bulletin3 from "../assets/projects/bulletin-3.jpg";
+import bulletin4 from "../assets/projects/bulletin-4.jpg";
+import bakunaIcon from "../assets/projects/bakuna-icon.png";
+import bakuna1 from "../assets/projects/bakuna-1.jpg";
+import bakuna2 from "../assets/projects/bakuna-2.jpg";
+import bakuna3 from "../assets/projects/bakuna-3.jpg";
 import spotiIcon from "../assets/assets/Art/SpotiDupe/Cover.png";
 
 export const EMAIL = "chubbyramirez103@gmail.com";
@@ -146,6 +155,48 @@ export const projects = [
         href: "https://github.com/andrey395-rgb/Sentiment-based-Website-Satisfaction-Index-Using-Word-Vectors",
       },
     ],
+  },
+  {
+    id: "barangay-bulletin",
+    title: "Barangay Bulletin",
+    kind: "Laravel web app, class project",
+    role: "Developer",
+    tile: "#23553a",
+    icon: bulletinIcon,
+    summary:
+      "An announcement board where barangay officials post updates and residents read and comment.",
+    description:
+      "A community bulletin for Barangay Matina Crossing in Davao City. Residents can search announcements, filter them by category and tag, and comment once they sign in. Officials with an author profile can write new posts or save drafts. Built for my Full-Stack Web Development course.",
+    did: [
+      "Built it with Laravel 12, Eloquent, SQLite and Tailwind CSS, with search, category and tag filters, pagination and a pinned post that always shows first.",
+      "Modeled the data with Eloquent relationships: accounts to author profiles, authors to posts, posts and residents to comments, and posts to tags through a pivot table.",
+      "Validated every form with Form Requests, so only officials can post and comments need real content.",
+      "Wrote factories and seeders that fill the site with authors, 51 posts, tags and comments.",
+    ],
+    stack: ["Laravel", "PHP", "Eloquent", "SQLite", "Tailwind CSS", "Blade"],
+    shots: [bulletin1, bulletin2, bulletin3, bulletin4],
+    links: [{ label: "View code", href: "https://github.com/andrey395-rgb/LabActivity11-Ramirez" }],
+  },
+  {
+    id: "bakuna-tracker",
+    title: "Barangay Bakuna Tracker",
+    kind: "Laravel web app, class project",
+    role: "Developer",
+    tile: "#cfe3e8",
+    icon: bakunaIcon,
+    summary:
+      "A vaccination dashboard for a barangay health center, flagging overdue shots at a glance.",
+    description:
+      "A sign-in dashboard for the Barangay Matina Crossing Health Center vaccination desk. It shows totals by status, warns about overdue vaccinations, lists who needs a follow-up, and has the full vaccine schedule on its own page. Built for my Full-Stack Web Development course.",
+    did: [
+      "Built the pages with Blade layouts and reusable components: stat cards that take props and panels that take slots.",
+      "Made the alert banner and follow-up list react to the data with Blade conditionals and loops.",
+      "Added a login so only signed-in staff see the dashboard, with the schedule seeded into SQLite.",
+      "Styled it with Tailwind CSS through Vite, and fixed the schedule table so it fits on phones.",
+    ],
+    stack: ["Laravel", "PHP", "Blade", "SQLite", "Tailwind CSS", "Vite"],
+    shots: [bakuna1, bakuna2, bakuna3],
+    links: [{ label: "View code", href: "https://github.com/andrey395-rgb/LabActivity9-Ramirez" }],
   },
   {
     id: "spotidupe",
