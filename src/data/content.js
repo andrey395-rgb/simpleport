@@ -182,7 +182,7 @@ export const projects = [
     title: "Barangay Bakuna Tracker",
     kind: "Laravel web app, class project",
     role: "Developer",
-    tile: "#cfe3e8",
+    tile: "#f2d7c4",
     icon: bakunaIcon,
     summary:
       "A vaccination dashboard for a barangay health center, flagging overdue shots at a glance.",
