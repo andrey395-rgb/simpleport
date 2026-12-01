@@ -13,14 +13,14 @@ const items = [
 function Life() {
   return (
     <section id="life" className="section">
-      <div className="section__head">
+      <div className="section__head" data-aos="fade-up">
         <h2 className="section__title">Off the clock</h2>
         <p className="section__sub">My friends call these my chobbies.</p>
       </div>
       <ul className="life">
-        {items.map((it) => (
+        {items.map((it, i) => (
           <li key={it.note} style={{ "--tilt": `${it.tilt}deg` }}>
-            <figure className="polaroid polaroid--small">
+            <figure className="polaroid polaroid--small" data-aos="fade-up" data-aos-delay={i * 80}>
               <img src={it.src} alt={it.alt} loading="lazy" />
               <figcaption className="hand">{it.note}</figcaption>
             </figure>

@@ -1004,10 +1004,25 @@ main {
   color: var(--clay);
 }
 
+/* ---------- Scroll reveals (AOS) ---------- */
+/* Shorter travel than AOS's default 100px, so reveals stay subtle. */
+[data-aos="fade-up"] {
+  transform: translate3d(0, 24px, 0);
+}
+
+[data-aos="fade-up"].aos-animate {
+  transform: translate3d(0, 0, 0);
+}
+
 /* ---------- Motion preferences ---------- */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  /* AOS skips animating here but leaves elements hidden; show them. */
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
   }
   *,
   *::before,

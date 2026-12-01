@@ -1,9 +1,9 @@
 function About() {
   return (
     <section id="about" className="section about">
-      <h2 className="section__title">A bit about me</h2>
+      <h2 className="section__title" data-aos="fade-up">A bit about me</h2>
       <div className="about__grid">
-        <div className="about__body">
+        <div className="about__body" data-aos="fade-up">
           <p>
             I've built shops, obstacle courses and pets for Roblox and Minecraft players, and a
             commercial Minecraft add-on. These days most of what I make lives on the web: sites
@@ -15,7 +15,7 @@ function About() {
             something I'll talk about for a week.
           </p>
         </div>
-        <dl className="facts">
+        <dl className="facts" data-aos="fade-up" data-aos-delay="120">
           <div>
             <dt>Studying</dt>
             <dd>BS Computer Science, Ateneo de Davao University</dd>

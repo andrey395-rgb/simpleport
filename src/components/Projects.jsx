@@ -7,7 +7,7 @@ function Projects({ onOpen }) {
 
   return (
     <section id="work" className="section">
-      <div className="section__head">
+      <div className="section__head" data-aos="fade-up">
         <h2 className="section__title">Things I've built</h2>
         <p className="section__sub">Click a project for the story, screenshots and links.</p>
       </div>
@@ -16,6 +16,7 @@ function Projects({ onOpen }) {
         <button
           type="button"
           className="project project--featured"
+          data-aos="fade-up"
           onClick={() => onOpen(featured)}
           aria-haspopup="dialog"
         >
@@ -33,8 +34,8 @@ function Projects({ onOpen }) {
       )}
 
       <ul className="projects">
-        {rest.map((p) => (
-          <li key={p.id}>
+        {rest.map((p, i) => (
+          <li key={p.id} data-aos="fade-up" data-aos-delay={i * 80}>
             <button
               type="button"
               className="project"

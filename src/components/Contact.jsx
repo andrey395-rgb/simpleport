@@ -18,11 +18,11 @@ function Contact() {
 
   return (
     <section id="contact" className="section contact">
-      <h2 className="contact__title">Work with me</h2>
+      <h2 className="contact__title" data-aos="fade-up">Work with me</h2>
       <p className="contact__text">
         Have an internship, a project, or just want to say hi? My inbox is open.
       </p>
-      <a className="contact__email" href={mailto}>
+      <a className="contact__email" href={mailto} data-aos="fade-up" data-aos-delay="100">
         {EMAIL}
       </a>
       <div className="contact__actions">
