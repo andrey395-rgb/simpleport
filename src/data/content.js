@@ -220,6 +220,15 @@ export const projects = [
   },
 ];
 
+// Organizations and clients. Names only until each one approves logo use.
+export const workedWith = [
+  { name: "Mathematical Society of the Philippines, Davao Region Chapter", role: "Client" },
+  { name: "Jebran Miki", role: "Client" },
+  { name: "Delisoft Studios", role: "Game developer" },
+  { name: "SAMAHAN Systems Development", role: "Developer team" },
+  { name: "CSSEC, Ateneo de Davao", role: "Student council" },
+];
+
 export const experience = [
   {
     org: "SAMAHAN Systems Development",

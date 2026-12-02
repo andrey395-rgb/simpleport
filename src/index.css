@@ -383,6 +383,65 @@ main {
   }
 }
 
+/* ---------- Worked with ---------- */
+.worked {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: start;
+  gap: 16px clamp(24px, 4vw, 56px);
+  padding-block: 28px 8px;
+}
+
+.worked__title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--muted);
+  padding-top: 2px;
+  white-space: nowrap;
+}
+
+.worked__list {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 18px clamp(18px, 2.4vw, 32px);
+}
+
+.worked__item {
+  display: flex;
+  flex-direction: column;
+}
+
+/* The About band follows; keep the gap between them modest. */
+.worked + .about {
+  padding-top: clamp(48px, 7vw, 80px);
+}
+
+@media (max-width: 980px) {
+  .worked__list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.worked__name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.worked__role {
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+@media (max-width: 640px) {
+  .worked {
+    grid-template-columns: 1fr;
+  }
+  .worked__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 /* ---------- Sections ---------- */
 .section {
   padding-top: var(--space);
